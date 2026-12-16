@@ -1,0 +1,17 @@
+{
+ "name": "seg_pidnet",
+ "group": "SEG",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, mIoU above chance",
+ "metric": "val mIoU",
+ "value": 0.2785,
+ "chance": 0.0182,
+ "first10_loss": 0.95214,
+ "last10_loss": 0.27358,
+ "gpu_h": 0.009,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-16 15:21",
+ "notes": "96x320, 5027 train / 2981 val frames; steps 6000; lite re-implementation"
+}
